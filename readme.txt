@@ -4,10 +4,10 @@ Tags: dashboard, admin, wpml, acf, custom-post-type
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.12.1
+Stable tag: 1.13.0
 License: Proprietary
 
-WordPress サイトの管理画面ダッシュボードを統一化するプラグイン。概要の件数表示(WPML 言語別・お問い合わせはフォーム別)、最近のコンテンツ更新、最近のお問い合わせ(MW WP Form / Flamingo・推移グラフ)、標準ウィジェット非表示、ACF メニュー非表示、コメント無効化、管理画面・ログイン画面のファビコン表示。
+WordPress サイトの管理画面ダッシュボードを統一化するプラグイン。概要の件数表示(WPML 言語別・お問い合わせはフォーム別)、最近のコンテンツ更新、最近のお問い合わせ(MW WP Form / Flamingo・推移グラフ)、標準ウィジェット非表示、ACF メニュー非表示、コメント無効化、管理画面・ログイン画面のファビコン表示、投稿一覧への列の追加。
 
 == 機能 ==
 
@@ -33,6 +33,9 @@ MW WP Form の問い合わせデータ(`mwf_*`)と Flamingo(Contact Form 7、`fl
 = 6. 管理画面・ログイン画面のファビコン =
 公開ページと同じファビコンを、管理画面とログイン画面のブラウザーのタブにも表示する。テーマ(子テーマ → 親テーマの順)の決まった置き場(img/common/・img/favicon/・common/img/・テーマ直下・img/・images/・assets/img/・assets/images/)から favicon-32x32.png → favicon.png → favicon.ico → favicon.svg → favicon-16x16.png の順に探し、最初に見つかったものを使う。設定は不要。WordPress のサイトアイコンを設定済みのサイトでは何もしない(WordPress が自分で表示するため)。見つからなければ何も出さない。公開ページには出さない。候補に合わないサイトは `hubert_dash_admin_favicon_url` フィルターで URL を指定、または '' を返して停止できる。
 
+= 7. 一覧の列 =
+投稿タイプごとの一覧に、アイキャッチ画像・最終更新者・最終更新日(並べ替え可)・タクソノミー・ACF フィールドの列を足せる。設定画面の「一覧の列」で、投稿タイプごとにチェックで選ぶ。初期状態ではどれもオフ(サイトごとのオプトイン)。ACF フィールドは ACF が有効なサイトでのみ選べる。列の位置は固定(アイキャッチはタイトルの前、ACF フィールドはタイトルの後、最終更新者・最終更新日は日付の前)。
+
 == 動作要件 ==
 
 * WordPress 6.0 以上
@@ -51,6 +54,9 @@ MW WP Form の問い合わせデータ(`mwf_*`)と Flamingo(Contact Form 7、`fl
 * `hubert_dash_admin_favicon_url` - 管理画面・ログイン画面に出すファビコンの URL('' で停止)
 
 == Changelog ==
+
+= 1.13.0 =
+* 追加: 投稿一覧に列を足す機能「一覧の列」。設定画面で投稿タイプごとに、アイキャッチ画像・最終更新者・最終更新日(並べ替え可)・タクソノミー・ACF フィールドを選べる。初期状態ではどれもオフで、設定しないサイトの表示は変わらない
 
 = 1.12.1 =
 * 動作確認バージョンを WordPress 7.2 に更新。機能変更なし
