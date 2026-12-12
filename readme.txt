@@ -4,7 +4,7 @@ Tags: dashboard, admin, wpml, acf, custom-post-type
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.16.3
+Stable tag: 1.16.4
 License: Proprietary
 
 WordPress サイトの管理画面ダッシュボードを統一化するプラグイン。概要の件数表示(WPML 言語別・お問い合わせはフォーム別)、最近のコンテンツ更新、最近のお問い合わせ(MW WP Form / Flamingo・推移グラフ)、標準ウィジェット非表示、ACF メニュー非表示、コメント無効化、管理画面・ログイン画面のファビコン表示、投稿一覧への列の追加。
@@ -55,6 +55,9 @@ MW WP Form の問い合わせデータ(`mwf_*`)と Flamingo(Contact Form 7、`fl
 * `hubert_dash_admin_favicon_url` - 管理画面・ログイン画面に出すファビコンの URL('' で停止)
 
 == Changelog ==
+
+= 1.16.4 =
+* 変更: 一覧の列 - 並び順を保存した一覧で、保存した並びに無い列(あとから増えた列、設定画面に出ない列)を、末尾ではなく最終更新者・最終更新日の手前に入れるようにした(保存した並びの最後が最終更新者・最終更新日のとき)。Popup Maker の一覧などで、最終更新者・最終更新日が右端に来る
 
 = 1.16.3 =
 * 修正: 一覧の列 - 一覧の列を自分で作り直すプラグイン(Popup Maker など)の一覧で、足した列(アイキャッチ・最終更新者・最終更新日・ACF フィールド)が出なかったのを直した。Admin Columns が有効な間は、これまでどおり足し直さない(同じ列が二重に出るのを避けるため)
