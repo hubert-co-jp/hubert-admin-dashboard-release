@@ -4,7 +4,7 @@ Tags: dashboard, admin, wpml, acf, custom-post-type
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.15.0
+Stable tag: 1.16.0
 License: Proprietary
 
 WordPress サイトの管理画面ダッシュボードを統一化するプラグイン。概要の件数表示(WPML 言語別・お問い合わせはフォーム別)、最近のコンテンツ更新、最近のお問い合わせ(MW WP Form / Flamingo・推移グラフ)、標準ウィジェット非表示、ACF メニュー非表示、コメント無効化、管理画面・ログイン画面のファビコン表示、投稿一覧への列の追加。
@@ -51,9 +51,19 @@ MW WP Form の問い合わせデータ(`mwf_*`)と Flamingo(Contact Form 7、`fl
 * `hubert_activity_cpts` - アクティビティ対象 CPT
 * `hubert_dash_hidden_widgets` - 非表示にする標準ウィジェット
 * `hubert_acf_show_admin` - ACF 管理メニューの表示判定
+* `hubert_dash_list_columns_thumb_ids` - 一覧の列で、アイキャッチの列として扱う列 id(既定は hubert_thumb / thumbnail / thumb / featured_image)
 * `hubert_dash_admin_favicon_url` - 管理画面・ログイン画面に出すファビコンの URL('' で停止)
 
 == Changelog ==
+
+= 1.16.0 =
+* 追加: 一覧の列 - 列を隠せるようにした。「並び順と幅」の各行のチェックを外すと、その列(日付・投稿者や、テーマ・他のプラグインの列も)を一覧に出さない。タイトルは隠せない
+* 変更: 一覧の列 - 並べ替えていない一覧の既定の並びを、アイキャッチが左端、最終更新者・最終更新日が右端にした(並び順を保存済みの一覧は変わらない)
+* 変更: 一覧の列 - アイキャッチの列の見出しを、文字から写真のアイコンにした(テーマが足しているアイキャッチの列も対象)
+* 追加: フィルター `hubert_dash_list_columns_thumb_ids`(アイキャッチの列として扱う列 id)
+
+= 1.15.1 =
+* 変更: 設定画面の説明文を整理。「一覧の列」で投稿タイプごとに繰り返していた操作の説明を、ページの頭に 1 回だけ出す形にまとめ、ほかのページの長い説明も短くした(機能・設定の値は変わらない)
 
 = 1.15.0 =
 * 変更: 設定画面を、機能ごとのページ(タブ)に分けた。「全体設定」「ダッシュボード」「お問い合わせ」「一覧の列」の 4 つで、最初に「全体設定」(各機能の状態の一覧)を表示する。保存は開いているページの項目だけに効き、ほかのページの設定は変わらない。保存済みの設定はそのまま引き継ぐ
