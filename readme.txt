@@ -2,9 +2,9 @@
 Contributors: hubert
 Tags: dashboard, admin, wpml, acf, custom-post-type
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.12.0
+Stable tag: 1.12.1
 License: Proprietary
 
 WordPress サイトの管理画面ダッシュボードを統一化するプラグイン。概要の件数表示(WPML 言語別・お問い合わせはフォーム別)、最近のコンテンツ更新、最近のお問い合わせ(MW WP Form / Flamingo・推移グラフ)、標準ウィジェット非表示、ACF メニュー非表示、コメント無効化、管理画面・ログイン画面のファビコン表示。
@@ -51,6 +51,9 @@ MW WP Form の問い合わせデータ(`mwf_*`)と Flamingo(Contact Form 7、`fl
 * `hubert_dash_admin_favicon_url` - 管理画面・ログイン画面に出すファビコンの URL('' で停止)
 
 == Changelog ==
+
+= 1.12.1 =
+* 動作確認バージョンを WordPress 7.2 に更新。機能変更なし
 
 = 1.12.0 =
 * 追加: 管理画面とログイン画面に、公開ページと同じテーマのファビコンを表示。テーマ(子テーマ → 親テーマ)の決まった置き場から favicon-32x32.png / favicon.png / favicon.ico / favicon.svg / favicon-16x16.png を探して使う(サイトごとの設定は不要)。ファイルの更新日時を版として付け、差し替え時に古いアイコンが残らないようにした。WordPress のサイトアイコンを設定済みのサイトと、テーマにファビコンが無いサイトでは何も出さない。公開ページの出力は変えない
